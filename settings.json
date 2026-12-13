@@ -1,0 +1,21 @@
+{
+    "arduino": {
+        "port": "COM3",
+        "baudrate": 9600
+    },
+    "ds1": {
+        "file_path": "C:/Users/danie/Documents/NBGI/DARK SOULS REMASTERED/1638/DRAKS0005.sl2",
+        "game_path": "C:/Users/danie/Documents/NBGI/DARK SOULS REMASTERED",
+        "backup_path": "C:/Users/danie/Documents/NBGI/DARK SOULS REMASTERED/backup_save"
+    },
+    "ds2": {
+        "file_path": "C:/Users/danie/AppData/Roaming/DarkSoulsII/01100001133f867f/DS2SOFS0000.sl2",
+        "game_path": "C:/Users/danie/AppData/Roaming/DarkSoulsII",
+        "backup_path": "C:/Users/danie/AppData/Roaming/DarkSoulsII/backup_save"
+    },
+    "ds3": {
+        "file_path": "C:/Users/danie/AppData/Roaming/DarkSoulsIII/01100001133f867f/DS30000.sl2",
+        "game_path": "C:/Users/danie/AppData/Roaming/DarkSoulsIII",
+        "backup_path": "C:/Users/danie/AppData/Roaming/DarkSoulsIII/backup_save"
+    }
+}

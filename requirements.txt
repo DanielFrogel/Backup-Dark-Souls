@@ -1,0 +1,6 @@
+customtkinter
+Pillow
+CTkMessagebox
+keyboard
+pygame
+pyserial
